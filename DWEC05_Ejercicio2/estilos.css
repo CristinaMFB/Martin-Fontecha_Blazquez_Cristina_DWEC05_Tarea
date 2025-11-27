@@ -1,0 +1,39 @@
+/*APARTADO 4.Añade las clases necesarias a los elementos y completa el archivo estilos.css para conseguir un aspecto similar al del enunciado.*/
+body {
+    margin: 20px;
+}
+
+.titulo {
+    text-align: left;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.contenedor {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.bicicleta {
+    width: 300px;
+    padding: 20px;
+    text-align: center;
+}
+
+.texto {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.nombre {
+    font-weight: bold;
+}
+
+.imagen {
+    width: 280px;
+    height: 180px;
+    object-fit: cover;
+    margin-top: 10px;
+}
